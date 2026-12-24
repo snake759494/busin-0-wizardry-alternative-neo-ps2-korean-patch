@@ -1,0 +1,41 @@
+{
+ "version": "v1.0",
+ "date": "2026-12-24",
+ "game": "Busin 0 - Wizardry Alternative Neo (Japan) (v2.01) / SLPM-65378 / PS2",
+ "assets": [
+  "BUSIN0_Wizardry_Alternative_Neo_PS2_KO_v1.0.xdelta",
+  "SLPM-65378_5C2A858B.pnach",
+  "SLPM-65378_AEDB8BB2.pnach"
+ ],
+ "xdelta_options": "xdelta3 -e -0 -S none -A (no compression)",
+ "src": {
+  "size": 1274544128,
+  "md5": "48a5639afdf9931913c7dde298dc5349",
+  "sha1": "91237a804cebfe955c7ea5e35e00445c7623ab6f",
+  "sha256": "31c28297a747df1f1193b78b078bb31d7f19e8568899a6f96aabed91ae8faa3d"
+ },
+ "out": {
+  "size": 1274544128,
+  "md5": "bb6bfb8e4cf47e7e8837fb47fe3bc1ed",
+  "sha1": "770d62ddd612ba99986fb4ff6406bbcca8bd424a",
+  "sha256": "55e31f4f8cc9eb2c2ab375a6353a40401e6ba778c938bc23657ade571b762802"
+ },
+ "patch": {
+  "size": 2640203,
+  "md5": "cda0a20b83059d772ef7e7feb47894cf",
+  "sha1": "9145c46c5ae17508d66b289c57e46a35805fa22b",
+  "sha256": "01336d216893ea6415b180de6dbceef255674e03ade6522f0462a874ac4e76c5"
+ },
+ "pnach_korean_5C2A858B": {
+  "size": 426,
+  "md5": "61ab3c62b41ea5c08346ca9757391428",
+  "sha1": "df545456d04f09a536208aa3e31c0e8da583b0ba",
+  "sha256": "382f7da47a572543f393d39db068a5f2832a3fdad358acb1e78068b8a1138c22"
+ },
+ "pnach_japan_AEDB8BB2": {
+  "size": 417,
+  "md5": "235baaa350f0b7c3e5aaa79cd9861738",
+  "sha1": "89c725405843a1c00114886e0d401ff4fd4a357f",
+  "sha256": "9c62c1d68fceaeb743b39d4614c503ecd4ffa16429c874aeae32c28740cea6a8"
+ }
+}

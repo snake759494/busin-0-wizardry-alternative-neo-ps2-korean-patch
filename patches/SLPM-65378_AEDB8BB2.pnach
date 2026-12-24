@@ -1,0 +1,13 @@
+gametitle=BUSIN 0 Wizardry Alternative NEO (SLPM-65378)
+
+[Widescreen 16:9]
+gsaspectratio=16:9
+author=Arapapa, Claude
+description=3D 화면의 좌우 시야를 넓혀 16:9 로 보여 줍니다.
+
+// 기본 카메라 (PCSX2 공식 패치, Arapapa)
+patch=1,EE,20130080,extended,3C023F53
+patch=1,EE,20130084,extended,34423333
+// 보조 카메라
+patch=1,EE,2013019C,extended,3C023F53
+patch=1,EE,201301A0,extended,34423333
